@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DECANT PERFUMERY · 3 Hermanos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" 
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="inicio.css">
+</head>
+
+<body>
+    <!-- barra de navegación -->
+    <nav class="nav" id="mainNav">
+        <a class="nav-logo" href="#hero">
+            <img src="imagenes/logo.png" alt="Logo 3 Hermanos" class="nav-logo-img">
+            <span>3hermanos Decant Perfumery</span>
+        </a>
+
+        <!-- menú -->
+        <ul class="nav-links">
+            <li><a href="#disenador">Diseñador</a></li>
+            <li><a href="#arabes">Árabes</a></li>
+            <li><a href="#completos">Completos</a></li>
+        </ul>
+
+        <!-- buscador de perfumes y carrito de compras -->
+        <div class="nav-icons">
+            <label class="nav-search" title="Buscar">
+                <svg fill="none" height="16" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" width="16">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <line x1="16.5" x2="22" y1="16.5" y2="22"></line>
+                </svg>
+
+                <input 
+                    type="search" 
+                    class="search-input" 
+                    id="searchInput" 
+                    placeholder="Buscar perfume"
+                >
+            </label>
+
+            <button class="nav-icon-btn cart-btn" id="openCart" title="Carrito">
+                <svg fill="none" height="17" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" width="17">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"></path>
+                </svg>
+
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- sección principal -->
+    <section class="hero" id="hero">
+
+        <!-- elementos del fondo -->
+        <div class="orbe o1"></div>
+        <div class="orbe o2"></div>
+        <div class="orbe o3"></div>
+        <div class="orbe o4"></div>
+
+        <div class="linea-h top"></div>
+        <div class="linea-h bot"></div>
+
+        <div class="esq tl"></div>
+        <div class="esq tr"></div>
+        <div class="esq bl"></div>
+        <div class="esq br"></div>
+
+        <div class="cursor-glow" id="cGlow"></div>
+        <div class="particulas" id="parts"></div>
+
+        <!-- contenido principal -->
+        <div class="hero-content">
+            <img 
+                src="imagenes/logo.png" 
+                alt="Logo 3 Hermanos Decant Perfumery" 
+                class="hero-logo-center"
+            >
+
+            <div class="logo-row">
+                <div class="hero-title">
+                    <span class="ht1">DECANT</span>
+                    <span class="ht2">PERFUMERY</span>
+                </div>
+            </div>
+
+            <div class="sub-row">
+                <div class="sub-dash"></div>
+                <span class="sub-txt">3 Hermanos · Fragancias de Lujo</span>
+                <div class="sub-dash"></div>
+            </div>
+
+            <p class="hero-slogan">
+                Descubre fragancias exclusivas que<br>
+                definen tu esencia única
+            </p>
+
+            <div class="hero-btns">
+                <button class="btn btn-gold" onclick="scrollToCatalogo()">
+                    Explorar Catálogo
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- catálogo de los perfumes -->
+    <section id="catalogo">
+
+        <div class="sec-header" id="disenador">
+            <div class="sh-line"></div>
+
+            <div class="sh-mid">
+                <p class="sh-eyebrow">Alta Perfumería</p>
+                <h2 class="sh-title">Perfumes de Diseñador</h2>
+            </div>
+
+            <div class="sh-line"></div>
+        </div>
+
+        <div class="grid" id="gridDisenador">
+        </div>
+
+      <!-- separador para cada categoria de perfumes -->
+        <div class="inter-sep">
+            <div class="is-line"></div>
+
+            <!-- dibujo hecho con codigo -->
+            <svg class="is-gem" fill="none" viewBox="0 0 40 40">
+                <polygon points="20,2 38,13 38,27 20,38 2,27 2,13" stroke="rgba(200,160,80,.7)" stroke-width="1"></polygon>
+                <circle cx="20" cy="20" fill="rgba(200,160,80,.8)" r="3"></circle>
+            </svg>
+
+            <div class="is-line"></div>
+        </div>
+
+        <div class="sec-header" id="arabes">
+            <div class="sh-line"></div>
+
+            <div class="sh-mid">
+                <p class="sh-eyebrow">Oriente Místico</p>
+                <h2 class="sh-title">Perfumes Árabes</h2>
+            </div>
+
+            <div class="sh-line"></div>
+        </div>
+
+        <div class="grid" id="gridArabes">
+        </div>
+
+        <div class="inter-sep">
+            <div class="is-line"></div>
+
+            <svg class="is-gem" fill="none" viewBox="0 0 40 40">
+                <polygon points="20,2 38,13 38,27 20,38 2,27 2,13" stroke="rgba(255,255,255,.35)" stroke-width="1"></polygon>
+                <circle cx="20" cy="20" fill="rgba(255,255,255,.55)" r="3"></circle>
+            </svg>
+
+            <div class="is-line"></div>
+        </div>
+
+        <div class="sec-header" id="completos">
+            <div class="sh-line"></div>
+
+            <div class="sh-mid">
+                <p class="sh-eyebrow">Luxury Bottles</p>
+                <h2 class="sh-title">Perfumes Completos</h2>
+            </div>
+
+            <div class="sh-line"></div>
+        </div>
+
+        <div class="grid" id="gridCompletos">
+        </div>
+    </section>
+
+    <!-- footer principal -->
+    <footer class="footer">
+        <div class="footer-div">
+            <div class="fd-l"></div>
+
+            <svg class="fd-g" fill="none" viewBox="0 0 24 24">
+                <polygon points="12,1 23,7 23,17 12,23 1,17 1,7" stroke="rgba(200,160,80,.5)" stroke-width=".8"></polygon>
+                <circle cx="12" cy="12" fill="rgba(200,160,80,.7)" r="2"></circle>
+            </svg>
+
+            <div class="fd-l"></div>
+        </div>
+
+        <p class="footer-marca">3hermanos Decant Perfumery</p>
+        <p class="footer-sub">3 Hermanos · Fragancias de Lujo</p>
+    </footer>
+
+    <div class="detalle-overlay" id="detalleOverlay">
+
+        <nav class="det-nav">
+            <button class="det-back" id="detBack">
+                <svg fill="none" height="14" viewBox="0 0 14 14" width="14">
+                    <path d="M9 2L4 7L9 12" stroke="currentColor" stroke-linecap="round" stroke-width="1.2"></path>
+                </svg>
+                Catálogo
+            </button>
+
+            <span class="det-nav-logo">3hermanos Decant Perfumery</span>
+            <div style="width:90px"></div>
+        </nav>
+
+        <!-- información del perfume (todas las clases det son detalles) -->
+        <div class="det-main">
+            <div class="det-img-col">
+                <div class="det-img-wrap">
+                    <img id="detImg" src="" alt="">
+                    <div class="det-img-badge" id="detBadge">Decant</div>
+                </div>
+            </div>
+
+            <div class="det-info-col">
+                <p class="det-eyebrow" id="detCategoria">Alta Perfumería</p>
+                <h1 class="det-name" id="detNombre">Nombre</h1>
+                <p class="det-tipo" id="detTipo">Eau de Parfum</p>
+
+                <div class="det-line"></div>
+
+                <span class="det-talla-label">Selecciona el tamaño</span>
+
+                <!-- botones para seleccionar el tamaño -->
+                <div class="det-tallas" id="detTallas">
+                    <button class="talla-btn activo" data-ml="5">
+                        <span id="tallaLabel5">5 ml</span>
+                        <span class="talla-precio" id="tp5"></span>
+                    </button>
+
+                    <button class="talla-btn" data-ml="10">
+                        <span id="tallaLabel10">10 ml</span>
+                        <span class="talla-precio" id="tp10"></span>
+                    </button>
+                </div>
+
+                <div class="det-precio" id="detPrecio">$000</div>
+
+                <button class="btn-anadir" id="addToCartBtn">
+                    ✦ Añadir al carrito
+                </button>
+            </div>
+        </div>
+
+        <!-- accordion con toda la información del perfume -->
+        <p class="det-info-title">INFORMACIONES DE PRODUCTO</p>
+
+        <div class="acordeones" id="acordeones">
+
+            <!-- descripción del perfume -->
+            <div class="acord-item" data-key="descripcion">
+                <button class="acord-btn">
+                    <div class="acord-btn-left">
+                        <span class="acord-label">Descripción</span>
+                    </div>
+
+                    <div class="acord-arrow">
+                        <svg viewBox="0 0 24 24">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                </button>
+
+                <div class="acord-body">
+                    <div class="acord-inner" id="aDescripcion"></div>
+                </div>
+            </div>
+
+            <!-- notas olfativas -->
+            <div class="acord-item" data-key="notas">
+                <button class="acord-btn">
+                    <div class="acord-btn-left">
+                        <span class="acord-label">Notas Olfativas</span>
+                    </div>
+
+                    <div class="acord-arrow">
+                        <svg viewBox="0 0 24 24">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                </button>
+
+                <div class="acord-body">
+                    <div class="acord-inner" id="aNotas"></div>
+                </div>
+            </div>
+
+            <!-- explicación de lo que es el decant -->
+            <div class="acord-item" data-key="decant">
+                <button class="acord-btn">
+                    <div class="acord-btn-left">
+                        <span class="acord-label">¿Qué es un Decant?</span>
+                    </div>
+
+                    <div class="acord-arrow">
+                        <svg viewBox="0 0 24 24">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                </button>
+
+                <div class="acord-body">
+                    <div class="acord-inner">
+                        <p>
+                            Un <strong>decant</strong> es una pequeña cantidad de fragancia original,
+                            extraída directamente del frasco oficial, envasada en un atomizador de vidrio.
+                        </p>
+
+                        <p>
+                            Es ideal para probar una fragancia antes de comprar el frasco completo,
+                            viajar o coleccionar varios aromas.
+                        </p>
+
+                        <ul>
+                            <li>Fragancia 100% original, no imitación</li>
+                            <li>Envase de vidrio con atomizador</li>
+                            <li>Sellado para conservar mejor el aroma</li>
+                            <li>Presentaciones de 5 ml y 10 ml</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- información sobre el envío y compra -->
+            <div class="acord-item" data-key="envio">
+                <button class="acord-btn">
+                    <div class="acord-btn-left">
+                        <span class="acord-label">Envío y Entrega</span>
+                    </div>
+
+                    <div class="acord-arrow">
+                        <svg viewBox="0 0 24 24">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                </button>
+
+                <div class="acord-body">
+                    <div class="acord-inner envio-copy">
+                        <p>
+                            Contamos con más stock aparte de las fotos publicadas.
+                            Puedes consultarnos por cualquier fragancia que estés buscando.
+                        </p>
+
+                        <p><strong>Envíos</strong></p>
+                        <p>Los envíos se realizan por <strong>DHL EXPRESS</strong>.</p>
+                        <p>Tardan de dos a tres días hábiles después de salir del almacén.</p>
+
+                        <p><strong>Preparación de paquetes:</strong></p>
+
+                        <ul>
+                            <li>Lunes, miércoles y viernes.</li>
+                            <li>Salen en ruta al día siguiente.</li>
+                        </ul>
+
+                        <p>Para dudas sobre tu pedido puedes contactarnos a:</p>
+
+                        <ul>
+                            <li>4871430945</li>
+                            <li>4871430946</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- recomendaciones según el perfume seleccionado -->
+        <div class="recomendaciones">
+            <div class="rec-header">
+                <p class="rec-eyebrow">También te puede interesar</p>
+                <h3 class="rec-title">La Combinación Perfecta</h3>
+            </div>
+
+            <div class="rec-grid" id="recGrid"></div>
+        </div>
+
+        <footer class="det-footer">
+            <p class="det-footer-marca">3hermanos Decant Perfumery</p>
+            <p class="det-footer-sub">3 Hermanos · Fragancias de Lujo</p>
+        </footer>
+    </div>
+
+    <!-- CARRITO DE COMPRAS -->
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+
+    <aside class="cart-panel" id="cartPanel" aria-label="Carrito de compras">
+        <div class="cart-head">
+            <h2 class="cart-title">Carrito</h2>
+            <button class="cart-close" id="closeCart" aria-label="Cerrar carrito">×</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-foot">
+            <div class="cart-row">
+                <span class="cart-label">Total estimado</span>
+                <span class="cart-total" id="cartTotal">$0</span>
+            </div>
+
+            <button class="checkout-btn" id="checkoutBtn">Simular compra</button>
+            <button class="clear-cart-btn" id="clearCartBtn">Vaciar carrito</button>
+        </div>
+    </aside>
+
+    <!-- Mensajes y modal de compra -->
+    <div class="toast" id="toast">Producto agregado</div>
+
+    <div class="purchase-modal" id="purchaseModal">
+        <div class="purchase-box">
+            <div class="purchase-ring">
+                <span class="purchase-check">✓</span>
+            </div>
+
+            <h3 class="purchase-title" id="purchaseTitle">Procesando</h3>
+            <p class="purchase-text" id="purchaseText">
+                Estamos simulando tu compra de forma segura.
+            </p>
+        </div>
+    </div>
+
+    <!-- checkouts (formularios de finalizacion de compra) -->
+    <div class="checkout-overlay" id="checkoutOverlay" aria-hidden="true">
+        <div class="checkout-shell" role="dialog" aria-modal="true" aria-label="Checkout premium">
+
+            <button class="checkout-close" id="checkoutClose" aria-label="Cerrar checkout">×</button>
+
+            <!-- todo lo visual de cada checkout -->
+            <section class="checkout-story">
+                <div class="checkout-glow g1"></div>
+                <div class="checkout-glow g2"></div>
+
+                <div class="story-sticky">
+                    <p class="story-kicker">No es sólo comprar, es un ritual.</p>
+                    <h2 class="story-title">Tu esencia está lista.</h2>
+
+                    <p class="story-copy">
+                        Finaliza tu pedido con 3 Hermanos Decant Perfumery.
+                    </p>
+
+                    <div class="story-steps">
+                        <div class="story-step">
+                            <span class="step-num">01</span>
+                            <p class="step-text">Datos de entrega protegidos.</p>
+                        </div>
+
+                        <div class="story-step">
+                            <span class="step-num">02</span>
+                            <p class="step-text">Servicio premium sólo para nuestros clientes.</p>
+                        </div>
+
+                        <div class="story-step">
+                            <span class="step-num">03</span>
+                            <p class="step-text">Compra exitosa.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- formulario de completar compra-->
+            <section class="checkout-form-side">
+    <h2 class="checkout-heading">Checkout</h2>
+    <p class="checkout-sub">Completa tus datos de envío y realiza el pago.</p>
+
+    <form id="checkoutForm">
+        <div class="checkout-grid">
+            <div class="checkout-group full">
+                <label for="checkoutName">Nombre</label>
+                <input class="checkout-input" id="checkoutName"
+                    placeholder="Nombre completo" autocomplete="name" required>
+            </div>
+
+            <div class="checkout-group full">
+                <label for="checkoutAddress">Dirección</label>
+                <input class="checkout-input" id="checkoutAddress"
+                    placeholder="Calle, número, colonia"
+                    autocomplete="street-address" required>
+            </div>
+
+            <div class="checkout-group">
+                <label for="checkoutCity">Ciudad</label>
+                <input class="checkout-input" id="checkoutCity"
+                    placeholder="Ciudad" autocomplete="address-level2" required>
+            </div>
+        </div>
+    </form>
+
+    <div class="checkout-summary">
+        <p class="summary-title">Resumen</p>
+        <div class="checkout-list" id="checkoutItems"></div>
+
+        <div class="checkout-total-line">
+            <span>Total</span>
+            <strong id="checkoutTotal">$0</strong>
+        </div>
+    </div>
+
+        <div id="cardPaymentBrick_container"></div>
+        <p id="paymentStatus" role="status" aria-live="polite"></p>
+
+        <div class="success-animation" id="successBox" hidden>
+            <div class="success-card">
+                <div class="checkmark">✓</div>
+                <h2>Compra exitosa</h2>
+                <p>Gracias por elegir 3 Hermanos Decant Perfumery.</p>
+            </div>
+        </div>
+    </section>
+
+                <!-- formulario para completar la compra (dirección y tarjeta)-->
+                <form id="checkoutForm" autocomplete="off">
+                    <div class="checkout-grid">
+
+                        <div class="checkout-group full">
+                            <label for="checkoutName">Nombre</label>
+                            <input 
+                                class="checkout-input" 
+                                id="checkoutName" 
+                                placeholder="Nombre completo" 
+                                required
+                            >
+                        </div>
+
+                        <div class="checkout-group full">
+                            <label for="checkoutAddress">Dirección</label>
+                            <input 
+                                class="checkout-input" 
+                                id="checkoutAddress" 
+                                placeholder="Calle, número, colonia" 
+                                required
+                            >
+                        </div>
+
+                        <div class="checkout-group">
+                            <label for="checkoutCity">Ciudad</label>
+                            <input 
+                                class="checkout-input" 
+                                id="checkoutCity" 
+                                placeholder="Ciudad" 
+                                required
+                            >
+                        </div>
+
+                        <div class="checkout-group">
+                            <label for="checkoutDate">Fecha</label>
+                            <input 
+                                class="checkout-input" 
+                                id="checkoutDate" 
+                                maxlength="5" 
+                                placeholder="MM/AA" 
+                                required
+                            >
+                        </div>
+
+                        <div class="checkout-group full">
+                            <label for="cardInput">Tarjeta</label>
+                            <input 
+                                class="checkout-input" 
+                                id="cardInput" 
+                                inputmode="numeric" 
+                                maxlength="19" 
+                                placeholder="1234 5678 9012 3456" 
+                                required
+                            >
+                        </div>
+
+                        <div class="checkout-group">
+                            <label for="checkoutCvv">CVV</label>
+                            <input 
+                                class="checkout-input" 
+                                id="checkoutCvv" 
+                                inputmode="numeric" 
+                                maxlength="3" 
+                                placeholder="123" 
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <!-- resumen de la compra -->
+                    <div class="checkout-summary">
+                        <p class="summary-title">Resumen</p>
+
+                        <div class="checkout-list" id="checkoutItems"></div>
+
+                        <div class="checkout-total-line">
+                            <span>Total</span>
+                            <strong id="checkoutTotal">$0</strong>
+                        </div>
+                    </div>
+
+                    <button class="premium-pay-btn" id="payBtn" type="submit">
+                        Finalizar compra
+                    </button>
+
+                    <p class="checkout-note">
+                        Gracias por confiar en 3 Hermanos Decant Perfumery.
+                    </p>
+                </form>
+
+                <!-- confirmación de compra  -->
+                <div class="success-animation" id="successBox">
+                    <div class="success-card">
+                        <div class="checkmark">✓</div>
+                        <h2>Compra exitosa</h2>
+                        <p>
+                            Tu pedido fue procesado. 
+                            Gracias por elegir 3 Hermanos Decant Perfumery.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="inicio.js" defer></script>
+    <script src="https://sdk.mercadopago.com/js/v2"></script>
+    <script> const mp = new MercadoPago("{{APP_USR-4966a8d9-c3a8-400b-bcea-e9c38ce2b9da}}"); </script>
+
+</body>
+</html>

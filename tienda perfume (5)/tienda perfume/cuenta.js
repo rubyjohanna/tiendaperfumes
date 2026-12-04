@@ -1,0 +1,1 @@
+fetch('/api/auth/yo').then(r=>r.json()).then(({usuario})=>{if(usuario){const a=document.getElementById('accountLink');a.title='Mi cuenta: '+usuario.nombre;a.setAttribute('aria-label',a.title);}}).catch(()=>{});

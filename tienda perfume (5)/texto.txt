@@ -1,0 +1,9 @@
+node --env-file=.env servidor.js para iniciar la app
+ngrok config add-authtoken 3MpSt4nSwqVKRg1nhnJ8gI3l3yp_6NKehie5BmDXadGGpNx8u para ngrok
+ngrok http http://127.0.0.1:3000
+
+tarjeta de prueba 
+num: 5474 9254 3267 0366
+titular: APRO
+venci: 11/30
+cvv: 123
