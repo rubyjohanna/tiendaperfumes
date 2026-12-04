@@ -280,7 +280,7 @@ async function consultarOrden(id) {
 if (process.argv[2] === "consultar") {
     consultarOrden(process.argv[3]);
 } else {
-    app.listen(port, "127.0.0.1", () => {
-        console.log(`Tienda disponible en http://127.0.0.1:${port}`);
+    app.listen(port, "0.0.0.0", () => {
+        console.log(`Tienda disponible en http://0.0.0.0:${port}`);
     });
 }
