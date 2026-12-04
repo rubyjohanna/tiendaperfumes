@@ -3746,3 +3746,114 @@ body {
     filter: drop-shadow(0 0 24px rgba(255, 255, 255, 0.34));
   }
 }
+
+/* Ajustes para teléfonos y pantallas pequeñas */
+@media (max-width: 900px) {
+  #catalogo,
+  #catalogo .sec-header {
+    scroll-margin-top: 120px;
+  }
+
+  #catalogo .sh-mid {
+    min-width: 0;
+    flex-shrink: 1;
+  }
+
+  .det-nav {
+    gap: 12px;
+  }
+
+  .det-back {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 850px) {
+  .checkout-overlay {
+    padding: 6px;
+  }
+
+  .checkout-shell {
+    width: 100%;
+    max-height: calc(100dvh - 12px);
+    grid-template: auto minmax(0, 1fr) / minmax(0, 1fr);
+    overflow: hidden;
+  }
+
+  .checkout-shell::before {
+    inset: 0;
+  }
+
+  .checkout-story {
+    min-height: 0;
+    max-height: 32dvh;
+    padding: 16px 56px 16px 16px;
+    overflow: hidden auto;
+  }
+
+  .story-kicker,
+  .story-title {
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+  }
+
+  .story-title {
+    font-size: clamp(22px, 5vw, 34px);
+  }
+
+  .story-copy {
+    font-size: 14px;
+  }
+
+  .story-steps {
+    display: none;
+  }
+
+  .checkout-form-side {
+    min-width: 0;
+    min-height: 0;
+    padding: 20px clamp(8px, 3vw, 24px);
+  }
+
+  .checkout-input {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  #mainNav .nav-icons {
+    width: 100%;
+    gap: 12px;
+  }
+
+  #mainNav .nav-search {
+    flex: 1;
+    min-width: 0;
+  }
+
+  #mainNav .search-input {
+    min-width: 0;
+    font-size: 16px;
+  }
+
+  #catalogo .sec-header {
+    gap: 8px;
+  }
+
+  #catalogo .sh-title {
+    font-size: clamp(24px, 6vw, 28px);
+    letter-spacing: 2px;
+    text-wrap: balance;
+  }
+
+  .grid,
+  .rec-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .det-nav-logo {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-align: right;
+  }
+}
